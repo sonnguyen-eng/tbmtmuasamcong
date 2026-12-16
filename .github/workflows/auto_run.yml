@@ -2,9 +2,9 @@ name: Auto Crawl TBMT TBYT & PACS
 
 on:
   schedule:
-    # Chạy tự động lúc 06:00 sáng và 20:30 tối hàng ngày (giờ Việt Nam UTC+7)
-    - cron: '0 23 * * *'
-    - cron: '30 13 * * *'
+   # Chạy tự động lúc 10:30 sáng và 22:00 tối hàng ngày (giờ Việt Nam UTC+7)
+    - cron: '30 3 * * *'
+    - cron: '0 15 * * *'
   workflow_dispatch:
 
 permissions:
